@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="mmmmiss @mmmmiss — Backend & AI Systems Engineer" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Wenjian Mo (@mmmmiss) — Backend & AI Systems Engineer" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&height=40&lines=Building+reliable+backends+with+Java+21+%26+Spring;Shipping+evaluable+AI+agents+with+LangGraph+%26+MCP;Benchmarks+over+buzzwords." alt="Typing SVG" />
