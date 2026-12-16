@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="70" viewBox="0 0 880 70" role="img" aria-label="footer">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="0.5" stop-color="#6366f1"/><stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      .w1 { animation: w1 9s ease-in-out infinite alternate; }
+      .w2 { animation: w2 12s ease-in-out infinite alternate; }
+      @keyframes w1 { from { transform: translateX(0); } to { transform: translateX(-60px); } }
+      @keyframes w2 { from { transform: translateX(-60px); } to { transform: translateX(0); } }
+    </style>
+  </defs>
+  <path class="w1" d="M-60 40 C 80 10, 220 10, 360 36 S 640 64, 780 30 S 940 20, 960 34 V70 H-60 Z" fill="url(#g1)" opacity="0.22"/>
+  <path class="w2" d="M-60 50 C 120 24, 260 64, 440 44 S 720 20, 960 48 V70 H-60 Z" fill="url(#g2)" opacity="0.14"/>
+</svg>
