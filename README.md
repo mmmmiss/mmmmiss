@@ -1,11 +1,11 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Wenjian Mo (@mmmmiss) — Backend & AI Systems Engineer" src="./assets/banner-dark.svg" width="100%" />
-  </picture>
+  <img alt="Wenjian Mo (@mmmmiss) — Backend & AI Systems Engineer" src="./assets/banner.jpg" width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&height=40&lines=Building+reliable+backends+with+Java+21+%26+Spring;Shipping+evaluable+AI+agents+with+LangGraph+%26+MCP;Benchmarks+over+buzzwords." alt="Typing SVG" />
+  <br />
+
+  <h3>Hi there 👋, I'm Wenjian Mo <code>@mmmmiss</code></h3>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&height=38&lines=Backend+%26+AI+Systems+Engineer+%C2%B7+Open+to+opportunities;Building+reliable+backends+with+Java+21+%26+Spring;Shipping+evaluable+AI+agents+with+LangGraph+%26+MCP;Benchmarks+over+buzzwords." alt="Typing SVG" />
 </div>
 
 ### 👋 About Me
@@ -61,17 +61,15 @@
   <code>LangGraph</code>&nbsp; <code>MCP</code>&nbsp; <code>Spring AI</code>&nbsp; <code>Hybrid RAG</code>&nbsp; <code>pgvector</code>&nbsp; <code>Redisson</code>&nbsp; <code>Canal</code>&nbsp; <code>JUnit 5</code>&nbsp; <code>pytest</code>&nbsp; <code>JMeter</code>
 </p>
 
-<!--
-  贡献贪吃蛇：推送后在 Actions 里手动运行一次 "Generate Contribution Snake"，再取消下面的注释
+### 🐍 Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mmmmiss/mmmmiss/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mmmmiss/mmmmiss/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/mmmmiss/mmmmiss/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mmmmiss/mmmmiss/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
--->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
