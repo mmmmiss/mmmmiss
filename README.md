@@ -10,22 +10,14 @@
 
 ### 👋 About Me
 
-<!-- 推送前将 your.email@example.com 替换为你的常用邮箱，或删除最后一行 -->
-
 - 🔭 专注 **Java 后端** 与 **AI Agent 工程**：高并发、数据一致性，以及可评测、可审计的智能体系统
 - ⚡ 习惯用压测、消融实验和单元测试为设计背书，并在文档里写清楚取舍与踩坑
-- 🌱 最近在做：LangGraph 多智能体编排 · MCP 读写隔离 · Hybrid RAG 评测
-- 📫 联系我：[your.email@example.com](mailto:your.email@example.com)
+- 🌱 最近在做：LangGraph 多智能体编排 · MCP 读写隔离 · Hybrid RAG 评测 · AI 求职决策助手
+- 📫 联系我：[mwj_2029@163.com](mailto:mwj_2029@163.com)
 
 ### ✨ Featured Projects
 
-<a href="https://github.com/mmmmiss/opspilot">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-opspilot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-opspilot-light.svg" />
-    <img alt="OpsPilot" src="./assets/project-opspilot-dark.svg" width="100%" />
-  </picture>
-</a>
+<a href="https://github.com/mmmmiss/opspilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-opspilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-opspilot-light.svg" /><img alt="OpsPilot" src="./assets/project-opspilot-dark.svg" width="49.5%" /></picture></a>&nbsp;<a href="https://github.com/mmmmiss/Job-Worth"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-jobworth-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-jobworth-light.svg" /><img alt="职得投 Job-Worth" src="./assets/project-jobworth-dark.svg" width="49.5%" /></picture></a>
 
 <a href="https://github.com/mmmmiss/freshmart"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-freshmart-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-freshmart-light.svg" /><img alt="FreshMart" src="./assets/project-freshmart-dark.svg" width="49.5%" /></picture></a>&nbsp;<a href="https://github.com/mmmmiss/zhiguang-community"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-zhiguang-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-zhiguang-light.svg" /><img alt="知光 Zhiguang" src="./assets/project-zhiguang-dark.svg" width="49.5%" /></picture></a>
 
@@ -37,6 +29,11 @@
 - LangGraph Supervisor + 原生 `interrupt()` 实现可持久化的人工审批（HITL）；只读诊断 / 写操作两个 MCP 服务物理隔离，写操作需短期 HMAC 审批令牌 + 4 级 RBAC
 - `bge-m3` + BM25 + RRF + Reranker 混合检索：`MRR@5 0.9833`、`Hit@3 100%`；批量向量化 `236s → 8.6s`（27×）
 - 📄 [架构设计](https://github.com/mmmmiss/opspilot/blob/main/docs/ARCHITECTURE.md) · [RAG 消融评测](https://github.com/mmmmiss/opspilot/blob/main/docs/benchmarks/m3-hybrid-rag-eval.md) · [Agent 评测报告](https://github.com/mmmmiss/opspilot/blob/main/docs/benchmarks/m5-agent-eval-report.md)
+
+**[职得投 Job-Worth](https://github.com/mmmmiss/Job-Worth)** — 面向大学生的 AI 求职岗位准入核验与决策助手
+- Chrome / Edge MV3 浏览器扩展（在 BOSS 直聘岗位页即点即判）+ React 18 / TypeScript Web 端 + FastAPI 后端；个人画像仅存浏览器本地，隐私与模型调用严格隔离
+- 拆解为「AI 结构化提取并绑定原文证据 → 人工复核可追溯 → 确定性规则引擎输出 MATCH / CONFLICT / UNKNOWN 三态结论」，硬性冲突优先于分数，配套 20 份 JD 评测集
+- 📄 [在线体验](https://37ognqb9p4zee5te1g2.traesite.cn/) · [演示视频](https://www.bilibili.com/video/BV1Aukfz8EAQ) · [技术设计](https://github.com/mmmmiss/Job-Worth/blob/main/docs/04-technical-design.md) · [决策记录](https://github.com/mmmmiss/Job-Worth/blob/main/docs/11-decision-log.md)
 
 **[FreshMart](https://github.com/mmmmiss/freshmart)** — 社区生鲜预售履约系统
 - Redis Lua 原子预占 + MySQL 账本 / 流水兜底，200 并发抢 10 件零超卖；退款状态机 + 渠道幂等键，5 个自提点对账差额为 0
@@ -54,9 +51,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=12&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Creact%2Cts%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=14&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Creact%2Cts%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=14&theme=light" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cfastapi%2Creact%2Cts%2Cmysql%2Cpostgres%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Cgit%2Clinux&perline=14&theme=dark" />
   </picture>
 </p>
 

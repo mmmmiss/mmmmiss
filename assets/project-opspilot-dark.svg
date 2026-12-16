@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="OpsPilot">
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="236" viewBox="0 0 432 236" role="img" aria-label="OpsPilot">
   <defs>
-    <clipPath id="c"><rect width="880" height="236" rx="14"/></clipPath>
+    <clipPath id="c"><rect width="432" height="236" rx="14"/></clipPath>
     <filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="38"/></filter>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; }
@@ -10,29 +10,26 @@
     </style>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="880" height="236" fill="#0d1117"/>
-    <circle cx="840" cy="10" r="90" fill="#a78bfa" opacity="0.22" filter="url(#blur)"/>
+    <rect width="432" height="236" fill="#0d1117"/>
+    <circle cx="392" cy="10" r="90" fill="#a78bfa" opacity="0.22" filter="url(#blur)"/>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="235" rx="13.5" fill="none" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="431" height="235" rx="13.5" fill="none" stroke="#30363d"/>
 
-  <circle cx="36" cy="36" r="4" fill="#a78bfa" class="pulse"/>
-  <text x="48" y="40" class="mono" font-size="11" letter-spacing="1.5" fill="#a78bfa">01 · FEATURED · AI AGENT PLATFORM</text>
-  <text x="848" y="42" text-anchor="end" class="sans" font-size="17" fill="#6e7681">↗</text>
+  <circle cx="32" cy="36" r="4" fill="#a78bfa" class="pulse"/>
+  <text x="44" y="40" class="mono" font-size="11" letter-spacing="1.4" fill="#a78bfa">01 · AI AGENT PLATFORM</text>
+  <text x="404" y="42" text-anchor="end" class="sans" font-size="17" fill="#6e7681">↗</text>
 
-  <text x="32" y="80" class="sans" font-size="26" font-weight="700" fill="#f0f6fc">OpsPilot</text>
-  <text x="32" y="105" class="sans" font-size="13.5" fill="#c9d1d9">企业级故障分诊与运维多智能体平台：LangGraph 多智能体编排 + HITL 人工审批 + 混合检索 RAG</text>
-  <text x="32" y="128" class="sans" font-size="12" fill="#6e7681">Python 3.12  ·  FastAPI  ·  LangGraph  ·  MCP  ·  PostgreSQL / pgvector  ·  Redis</text>
+  <text x="28" y="80" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">OpsPilot</text>
+  <text x="28" y="105" class="sans" font-size="13.5" fill="#c9d1d9">企业级故障分诊与运维多智能体平台</text>
+  <text x="28" y="128" class="sans" font-size="11.5" fill="#6e7681">Python 3.12 · FastAPI · LangGraph · MCP · pgvector</text>
 
-  <line x1="32" y1="146" x2="848" y2="146" stroke="#21262d"/>
-  <text x="32.0" y="194" class="sans" font-size="28" font-weight="700" fill="#f0f6fc">0.983</text>
-  <text x="32.0" y="216" class="sans" font-size="12" fill="#8b949e">MRR@5 · 混合检索</text>
-  <line x1="222.0" y1="166" x2="222.0" y2="214" stroke="#21262d"/>
-  <text x="236.0" y="194" class="sans" font-size="28" font-weight="700" fill="#f0f6fc">27×</text>
-  <text x="236.0" y="216" class="sans" font-size="12" fill="#8b949e">批量向量化提速</text>
-  <line x1="426.0" y1="166" x2="426.0" y2="214" stroke="#21262d"/>
-  <text x="440.0" y="194" class="sans" font-size="28" font-weight="700" fill="#f0f6fc">100%</text>
-  <text x="440.0" y="216" class="sans" font-size="12" fill="#8b949e">Prompt 注入拦截</text>
-  <line x1="630.0" y1="166" x2="630.0" y2="214" stroke="#21262d"/>
-  <text x="644.0" y="194" class="sans" font-size="28" font-weight="700" fill="#f0f6fc">70</text>
-  <text x="644.0" y="216" class="sans" font-size="12" fill="#8b949e">单元测试 · 0 lint</text>
+  <line x1="28" y1="146" x2="404" y2="146" stroke="#21262d"/>
+  <text x="28.0" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">0.983</text>
+  <text x="28.0" y="216" class="sans" font-size="11.5" fill="#8b949e">MRR@5 · 混合检索</text>
+  <line x1="141.3" y1="166" x2="141.3" y2="214" stroke="#21262d"/>
+  <text x="153.3" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">27×</text>
+  <text x="153.3" y="216" class="sans" font-size="11.5" fill="#8b949e">向量化提速</text>
+  <line x1="266.7" y1="166" x2="266.7" y2="214" stroke="#21262d"/>
+  <text x="278.7" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">100%</text>
+  <text x="278.7" y="216" class="sans" font-size="11.5" fill="#8b949e">防注入 · 70 单测</text>
 </svg>
