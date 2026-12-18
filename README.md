@@ -19,7 +19,7 @@
 
 <a href="https://github.com/mmmmiss/opspilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-opspilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-opspilot-light.svg" /><img alt="OpsPilot" src="./assets/project-opspilot-dark.svg" width="49.5%" /></picture></a>&nbsp;<a href="https://github.com/mmmmiss/Job-Worth"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-jobworth-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-jobworth-light.svg" /><img alt="职得投 Job-Worth" src="./assets/project-jobworth-dark.svg" width="49.5%" /></picture></a>
 
-<a href="https://github.com/mmmmiss/freshmart"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-freshmart-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-freshmart-light.svg" /><img alt="FreshMart" src="./assets/project-freshmart-dark.svg" width="49.5%" /></picture></a>&nbsp;<a href="https://github.com/mmmmiss/zhiguang-community"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-zhiguang-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-zhiguang-light.svg" /><img alt="知光 Zhiguang" src="./assets/project-zhiguang-dark.svg" width="49.5%" /></picture></a>
+<a href="https://github.com/mmmmiss/freshmart"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-freshmart-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-freshmart-light.svg" /><img alt="FreshMart" src="./assets/project-freshmart-dark.svg" width="49.5%" /></picture></a>&nbsp;<a href="https://github.com/mmmmiss/proxydoc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-proxydoc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-proxydoc-light.svg" /><img alt="proxydoc" src="./assets/project-proxydoc-dark.svg" width="49.5%" /></picture></a>
 
 <details>
 <summary><b>📋 展开查看项目亮点与文档</b></summary>
@@ -40,10 +40,10 @@
 - 下单 SQL `18 → 9` 条，P99 `500ms → 190ms`；9 个定时任务用 Redisson 锁防多实例重复执行
 - 📄 [领域模型](https://github.com/mmmmiss/freshmart/blob/main/docs/02-%E9%A2%86%E5%9F%9F%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A1%A8%E7%BB%93%E6%9E%84.md) · [性能优化与故障复盘](https://github.com/mmmmiss/freshmart/blob/main/docs/10-%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%B8%8E%E6%95%85%E9%9A%9C%E5%A4%8D%E7%9B%98.md) · [自研压测器](https://github.com/mmmmiss/freshmart/blob/main/tools/loadtest/OrderLoadTest.java)
 
-**[知光 Zhiguang](https://github.com/mmmmiss/zhiguang-community)** — 图文知识社区后端（基于开源项目的二次工程实践）
-- 位图存点赞事实 + Kafka 异步聚合，压测 4,097 req/s 且 MySQL 计数写入 0 次；ES `search_after` 深分页第 1 / 100 页耗时持平
-- 修复热 key 探测器并发丢计数（8 线程下丢失 81% → 精确计数）、空闲 key 内存泄漏与 Kafka 毒丸消息阻塞
-- 📄 [HotKeyDetector 修复](https://github.com/mmmmiss/zhiguang-community/blob/main/backend/src/main/java/com/tongji/cache/hotkey/HotKeyDetector.java) · [对应单测](https://github.com/mmmmiss/zhiguang-community/blob/main/backend/src/test/java/com/tongji/cache/hotkey/HotKeyDetectorTest.java)
+**[proxydoc](https://github.com/mmmmiss/proxydoc)** — 离线、零 AI 依赖、确定性的本地代理与 TUN 配置诊断 CLI
+- 单一静态 Go 二进制文件，4 层只读探测（系统代理 / TUN 与路由 / Shell 环境变量 / Git 配置）覆盖 macOS / Linux / Windows / WSL2 网络脑裂排查
+- 内置 6 条确定性冲突规则（含 WSL2 NAT 回环隔离）、`--redact` 脱敏分享与 `--json` 结构化输出，可作为 AI Agent 离线诊断工具
+- 📄 [中文文档](https://github.com/mmmmiss/proxydoc/blob/main/README_CN.md) · [Releases 下载](https://github.com/mmmmiss/proxydoc/releases) · [Agent Skill](https://github.com/mmmmiss/proxydoc/blob/main/SKILL.md)
 
 </details>
 
