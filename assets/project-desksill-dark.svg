@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="236" viewBox="0 0 432 236" role="img" aria-label="DeskSill">
+  <defs>
+    <clipPath id="c"><rect width="432" height="236" rx="14"/></clipPath>
+    <filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="38"/></filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="432" height="236" fill="#0d1117"/>
+    <circle cx="392" cy="10" r="90" fill="#2dd4bf" opacity="0.22" filter="url(#blur)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="235" rx="13.5" fill="none" stroke="#30363d"/>
+
+  <circle cx="32" cy="36" r="4" fill="#2dd4bf" class="pulse"/>
+  <text x="44" y="40" class="mono" font-size="11" letter-spacing="1.4" fill="#2dd4bf">01 · LOCAL-FIRST DESKTOP APP</text>
+  <text x="404" y="42" text-anchor="end" class="sans" font-size="17" fill="#6e7681">↗</text>
+
+  <text x="28" y="80" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">DeskSill</text>
+  <text x="28" y="105" class="sans" font-size="13.5" fill="#c9d1d9">本地离线 4K 沉浸自习室 &amp; 模块化桌面工作台</text>
+  <text x="28" y="128" class="sans" font-size="11.5" fill="#6e7681">Electron 34 · React 19 · TypeScript · SQLite · WASAPI</text>
+
+  <line x1="28" y1="146" x2="404" y2="146" stroke="#21262d"/>
+  <text x="28.0" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">4K 窗景</text>
+  <text x="28.0" y="216" class="sans" font-size="11.5" fill="#8b949e">纯音乐 · 勿扰静音</text>
+  <line x1="141.3" y1="166" x2="141.3" y2="214" stroke="#21262d"/>
+  <text x="153.3" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">60 秒</text>
+  <text x="153.3" y="216" class="sans" font-size="11.5" fill="#8b949e">AI 一句话造插件</text>
+  <line x1="266.7" y1="166" x2="266.7" y2="214" stroke="#21262d"/>
+  <text x="278.7" y="194" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">Win/Mac</text>
+  <text x="278.7" y="216" class="sans" font-size="11.5" fill="#8b949e">100% 本地离线</text>
+</svg>
